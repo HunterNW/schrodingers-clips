@@ -5,24 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Schrodinger's Clips</title>
 <style>
-  :root { --bg:#f7f8fa; --ink:#15181d; --mute:#5b6370; --accent:#2b6cb0; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#0f1115; --ink:#e8eaed; --mute:#9aa3ad; --accent:#63b3ed; } }
+  :root { --bg:#f7f8fa; --ink:#15181d; --mute:#5b6370; --accent:#2b6cb0; --line:#dde1e7; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f1115; --ink:#e8eaed; --mute:#9aa3ad; --accent:#63b3ed; --line:#2a2f37; } }
   body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.55 system-ui, sans-serif; }
   main { max-width:640px; margin:0 auto; padding:48px 16px; }
   h1 { font-size:1.8rem; margin:0 0 .4em; } a { color:var(--accent); } .mute { color:var(--mute); font-size:.92rem; }
+  .yt { display:inline-flex; align-items:center; gap:10px; padding:10px 14px; border:1px solid var(--line);
+        border-radius:10px; text-decoration:none; color:var(--ink); font-weight:600; }
+  footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--line); }
+  footer a { margin-right:16px; }
 </style>
 </head>
 <body>
 <main>
   <h1>Schrodinger's Clips</h1>
   <p>Short, fact-checked physics explainers on YouTube: one concept per video, in under a minute.</p>
+  <p><a class="yt" href="https://www.youtube.com/@clipschrodinger">
+    <svg width="36" height="25" viewBox="0 0 36 25" aria-hidden="true"><rect width="36" height="25" rx="6" fill="#FF0000"/><path d="M14.5 7.5v10l8.5-5z" fill="#fff"/></svg>
+    Watch Schrodinger's Clips on YouTube</a></p>
   <p>Every video is written from an openly licensed textbook (OpenStax Physics, CC BY 4.0), checked
      claim by claim against that source, and reviewed by a person before it's published. Narration
      uses a synthetic (AI) voice, which each video's description notes.</p>
-  <p>The channel's own publishing tool, <b>physics-shorts</b>, uses the YouTube API to upload the
-     channel's videos and read the channel's statistics. It is used only by the channel owner.</p>
-  <p><a href="privacy.html">Privacy policy</a></p>
-  <p class="mute">Source material: OpenStax, Physics. Access for free at openstax.org.</p>
+  <p>The channel's own publishing tool, <b>physics-shorts</b>, uses <b>YouTube API Services</b> to upload
+     the channel's videos and read the channel's statistics. It is used only by the channel owner.</p>
+  <footer>
+    <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a>
+    <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>
+    <p class="mute">Source material: OpenStax, Physics. Access for free at openstax.org.</p>
+  </footer>
 </main>
 </body>
 </html>
